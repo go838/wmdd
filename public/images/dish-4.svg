@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="180" rx="100" ry="60" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="175" rx="90" ry="50" fill="#FFFAF0"/>
+  <path d="M130,155 Q200,130 270,155 Q260,180 200,195 Q140,180 130,155" fill="#FFFAF0"/>
+  <ellipse cx="200" cy="170" rx="70" ry="35" fill="#FFFFFF"/>
+  <g fill="#F5DEB3">
+    <ellipse cx="170" cy="165" rx="18" ry="12"/>
+    <ellipse cx="200" cy="170" rx="20" ry="14"/>
+    <ellipse cx="230" cy="165" rx="18" ry="12"/>
+    <ellipse cx="185" cy="180" rx="16" ry="11"/>
+    <ellipse cx="215" cy="178" rx="16" ry="11"/>
+  </g>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">白米饭</text>
+</svg>

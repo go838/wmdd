@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="190" rx="120" ry="75" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="185" rx="110" ry="65" fill="#F0FFFF"/>
+  <path d="M140,190 Q180,165 220,190 Q260,215 220,225 Q180,235 140,225 Q100,215 140,190" fill="#9370DB" opacity="0.3"/>
+  <ellipse cx="180" cy="185" rx="30" ry="22" fill="#FFD700"/>
+  <ellipse cx="220" cy="185" rx="30" ry="22" fill="#FFD700"/>
+  <g fill="#9370DB" opacity="0.6">
+    <ellipse cx="160" cy="200" rx="12" ry="8"/>
+    <ellipse cx="200" cy="205" rx="15" ry="10"/>
+    <ellipse cx="240" cy="200" rx="12" ry="8"/>
+  </g>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">紫菜蛋花汤</text>
+</svg>

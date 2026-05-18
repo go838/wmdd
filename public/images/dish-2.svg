@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="180" rx="120" ry="70" fill="#DEB887"/>
+  <ellipse cx="200" cy="175" rx="110" ry="60" fill="#F5DEB3"/>
+  <rect x="140" y="140" width="15" height="15" fill="#FFD700" rx="2"/>
+  <rect x="165" y="150" width="12" height="12" fill="#FFD700" rx="2"/>
+  <rect x="185" y="145" width="14" height="14" fill="#FFD700" rx="2"/>
+  <rect x="210" y="155" width="13" height="13" fill="#FFD700" rx="2"/>
+  <rect x="235" y="148" width="12" height="12" fill="#FFD700" rx="2"/>
+  <polygon points="150,165 155,175 145,175" fill="#DC143C"/>
+  <polygon points="180,170 185,180 175,180" fill="#DC143C"/>
+  <polygon points="210,168 215,178 205,178" fill="#DC143C"/>
+  <polygon points="240,172 245,182 235,182" fill="#DC143C"/>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">宫保鸡丁</text>
+</svg>

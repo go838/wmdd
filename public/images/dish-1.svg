@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="180" rx="120" ry="70" fill="#8B4513"/>
+  <ellipse cx="200" cy="175" rx="110" ry="60" fill="#A0522D"/>
+  <ellipse cx="200" cy="170" rx="100" ry="50" fill="#CD853F"/>
+  <circle cx="160" cy="155" r="12" fill="#8B0000"/>
+  <circle cx="200" cy="160" r="10" fill="#8B0000"/>
+  <circle cx="240" cy="155" r="12" fill="#8B0000"/>
+  <circle cx="180" cy="175" r="10" fill="#A52A2A"/>
+  <circle cx="220" cy="175" r="10" fill="#A52A2A"/>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">红烧肉</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="180" rx="110" ry="65" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="175" rx="95" ry="55" fill="#F0FFF0"/>
+  <g fill="#90EE90">
+    <ellipse cx="160" cy="165" rx="22" ry="15" transform="rotate(-20, 160, 165)"/>
+    <ellipse cx="200" cy="170" rx="25" ry="18" transform="rotate(10, 200, 170)"/>
+    <ellipse cx="240" cy="165" rx="22" ry="15" transform="rotate(20, 240, 165)"/>
+    <ellipse cx="180" cy="185" rx="20" ry="14" transform="rotate(-10, 180, 185)"/>
+    <ellipse cx="220" cy="185" rx="20" ry="14" transform="rotate(5, 220, 185)"/>
+  </g>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">拍黄瓜</text>
+</svg>

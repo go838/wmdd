@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="180" rx="110" ry="65" fill="#DEB887"/>
+  <ellipse cx="200" cy="175" rx="100" ry="55" fill="#F5DEB3"/>
+  <g fill="#FFFACD">
+    <ellipse cx="150" cy="160" rx="25" ry="18"/>
+    <ellipse cx="200" cy="165" rx="28" ry="20"/>
+    <ellipse cx="250" cy="160" rx="25" ry="18"/>
+    <ellipse cx="175" cy="185" rx="22" ry="16"/>
+    <ellipse cx="225" cy="185" rx="22" ry="16"/>
+  </g>
+  <g fill="#FFD700">
+    <circle cx="145" cy="155" r="5"/>
+    <circle cx="195" cy="160" r="6"/>
+    <circle cx="245" cy="155" r="5"/>
+    <circle cx="170" cy="180" r="4"/>
+    <circle cx="220" cy="180" r="4"/>
+  </g>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">蛋炒饭</text>
+</svg>

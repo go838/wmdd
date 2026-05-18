@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <rect x="140" y="140" width="120" height="100" rx="20" fill="#FFFFFF"/>
+  <rect x="145" y="145" width="110" height="90" rx="15" fill="#FFE4E1"/>
+  <ellipse cx="200" cy="175" rx="45" ry="30" fill="#FFDAB9"/>
+  <ellipse cx="200" cy="170" rx="40" ry="25" fill="#FFA500" opacity="0.5"/>
+  <g fill="#FFD700">
+    <circle cx="180" cy="165" r="6"/>
+    <circle cx="200" cy="160" r="7"/>
+    <circle cx="220" cy="165" r="6"/>
+    <circle cx="190" cy="180" r="5"/>
+    <circle cx="210" cy="180" r="5"/>
+  </g>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">芒果布丁</text>
+</svg>

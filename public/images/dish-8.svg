@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="190" rx="120" ry="75" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="185" rx="110" ry="65" fill="#FFFAF0"/>
+  <path d="M120,180 Q160,150 200,180 Q240,210 200,220 Q160,230 120,220 Q80,210 120,180" fill="#FF6347" opacity="0.3"/>
+  <ellipse cx="180" cy="175" rx="35" ry="25" fill="#FFD700"/>
+  <ellipse cx="220" cy="175" rx="35" ry="25" fill="#FFD700"/>
+  <ellipse cx="200" cy="190" rx="40" ry="28" fill="#FF6347" opacity="0.4"/>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">番茄蛋汤</text>
+</svg>

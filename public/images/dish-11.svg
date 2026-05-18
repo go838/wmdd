@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF5E6"/>
+  <ellipse cx="200" cy="200" rx="100" ry="70" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="195" rx="90" ry="60" fill="#FFFAF0"/>
+  <ellipse cx="200" cy="180" rx="70" ry="50" fill="#FFA500"/>
+  <ellipse cx="200" cy="175" rx="60" ry="40" fill="#FF8C00"/>
+  <g fill="#FFD700">
+    <circle cx="180" cy="165" r="8"/>
+    <circle cx="210" cy="170" r="7"/>
+    <circle cx="195" cy="185" r="6"/>
+  </g>
+  <text x="200" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#FF6B35">橙汁</text>
+</svg>
